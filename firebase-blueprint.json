@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user's Cadence music preferences and profile synced via Google Sign-In.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the profile owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown in the Home screen Welcome greeting."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Optional Google account email (strictly owner-only PII)."
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Optional Google account profile photo URL."
+        },
+        "preferredLanguages": {
+          "type": "array",
+          "description": "Selected music languages (bounded to 10 entries)."
+        },
+        "preferredGenres": {
+          "type": "array",
+          "description": "Selected favorite genres (bounded to 12 entries)."
+        },
+        "setupCompleted": {
+          "type": "boolean",
+          "description": "Whether the one-time setup flow has been completed."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (clients submit FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated (clients submit FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "preferredLanguages",
+        "preferredGenres",
+        "setupCompleted",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Per-user profile and music setup preferences isolated to the authenticated Google account owner."
+    }
+  }
+}

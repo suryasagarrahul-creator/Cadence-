@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="tagline_ad_free">100% Ad-Free Hi-Fi Player</string>
+    <string name="nav_home">For You</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_equalizer">Equalizer</string>
+    <string name="speed_dial_title">Speed Dial</string>
+    <string name="speed_dial_subtitle">One-tap favorites &amp; pinned tracks</string>
+    <string name="recommended_title">Recommended For You</string>
+    <string name="recommended_subtitle">Tuned from your listening habits</string>
+    <string name="ad_free_collection_title">Ad-Free Studio Selection</string>
+    <string name="device_library_title">On This Device</string>
+    <string name="scan_device_music">Scan Phone Music</string>
+    <string name="import_audio_files">Import Audio</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="equalizer_title">Earphone Equalizer</string>
+    <string name="output_bluetooth">Bluetooth Earbuds</string>
+    <string name="output_wired">Wired Earphones</string>
+    <string name="output_usb">USB-C Audio</string>
+    <string name="output_speaker">Phone Speaker</string>
+</resources>

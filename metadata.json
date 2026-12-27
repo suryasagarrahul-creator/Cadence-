@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Ad-free mobile music player with per-earphone equalizer, live wired/Bluetooth output detection, Speed Dial, and usage-based recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
